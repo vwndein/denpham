@@ -294,4 +294,15 @@ h2.sec { font-size: 18px; font-weight: 600; margin: 0; }
 .soon-art { width: 72px; height: 72px; margin-bottom: 10px; }
 .soon h2 { font-size: 28px; font-weight: 700; margin: 0; letter-spacing: -0.5px; }
 .soon p { margin: 6px 0 0; max-width: 46ch; line-height: 1.7; }
-.soon-cmd { font-size: 14px; background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 10px 16px; margin: 18px 0 10px !important; }
+.soon-cmd { font-size: 14px; background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 10px 16px; margin: 18px 0 0 !important; }
+
+/* Footer always sits at the bottom of the screen, even on short pages like the blog */
+.wrap { min-height: 100svh; display: flex; flex-direction: column; }
+.site-footer { margin-top: auto; }
+.home { margin-bottom: 64px; }
+.blogpage { padding-bottom: 56px; }
+.blogpage { padding-top: 20px; padding-bottom: 32px; }
+.btitle { margin: 8px 0 20px; }
+.soon { padding: 32px 28px; }
+.soon-art { width: 60px; height: 60px; margin-bottom: 6px; }
+.site-footer { padding: 18px 4px 22px; }

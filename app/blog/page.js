@@ -25,9 +25,6 @@ function ComingSoon() {
         <span className="hl">$</span> git commit -m &quot;first post&quot;
         <span className="cursor" />
       </p>
-      <Link className="back" href="/">
-        <IconArrowLeft size={18} /> Back to Portfolio
-      </Link>
     </div>
   );
 }

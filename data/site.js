@@ -83,6 +83,17 @@ export const skills = [
 
 export const projects = [
   {
+    title: "Sundial",
+    featured: true,
+    color: "#cf6424",
+    image: "/projects/sundial.jpg",
+    live: "https://sundial-asu.vercel.app/",
+    repo: "https://github.com/vwndein/sundial",
+    description:
+      "An ASU degree roadmap planner. It builds a prerequisite graph and maps out which courses to take in which term, with what-if planning across majors. Claude parses the prerequisite text.",
+    tags: ["Next.js", "Claude API", "PostgreSQL"],
+  },
+  {
     title: "TransitPulse",
     featured: true,
     color: "#3a78c9",
@@ -92,17 +103,6 @@ export const projects = [
     description:
       "A live map of every Valley Metro bus and light rail vehicle in Phoenix. An always-on worker keeps pulling the real-time feed, and the map shows about 700 vehicles at once, colored by status, with a filter for each route.",
     tags: ["Real-time", "AWS", "Vercel"],
-  },
-  {
-    title: "Sundial",
-    featured: true,
-    color: "#c27c1e",
-    image: "/projects/sundial.jpg",
-    live: "https://sundial-asu.vercel.app/",
-    repo: "https://github.com/vwndein/sundial",
-    description:
-      "An ASU degree roadmap planner. It builds a prerequisite graph and maps out which courses to take in which term, with what-if planning across majors. Claude parses the prerequisite text.",
-    tags: ["Next.js", "Claude API", "PostgreSQL"],
   },
   {
     title: "QuizCraft",
