@@ -1,4 +1,5 @@
 import { GeistMono } from "geist/font/mono";
+import { Analytics } from "@vercel/analytics/next";
 import "devicon/devicon.min.css";
 import "./globals.css";
 import Header from "@/components/Header";
@@ -36,6 +37,7 @@ export default function RootLayout({ children }) {
           {children}
           <Footer />
         </div>
+        <Analytics />
       </body>
     </html>
   );
