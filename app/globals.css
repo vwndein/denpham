@@ -13,12 +13,12 @@
   --str: #a5d6ff;
   --fn: #d2a8ff;
   --var: #79c0ff;
-  --ok: #3fb950;
+  --ok: #f0883e;
   --g0: #21262d;
-  --g1: #0e4429;
-  --g2: #006d32;
-  --g3: #26a641;
-  --g4: #39d353;
+  --g1: #5c2a0a;
+  --g2: #9b4a12;
+  --g3: #db6d1a;
+  --g4: #f0883e;
 }
 :root[data-theme="light"] {
   color-scheme: light;
@@ -32,12 +32,12 @@
   --str: #0a3069;
   --fn: #8250df;
   --var: #0550ae;
-  --ok: #1a7f37;
+  --ok: #bc4c00;
   --g0: #ebedf0;
-  --g1: #9be9a8;
-  --g2: #40c463;
-  --g3: #30a14e;
-  --g4: #216e39;
+  --g1: #ffd8b5;
+  --g2: #ffb77c;
+  --g3: #f0883e;
+  --g4: #bc4c00;
 }
 
 @theme inline {
